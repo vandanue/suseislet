@@ -3,10 +3,6 @@
 /*
  * predict.h  --  Trace prediction with plane-wave destruction
  *
- * Ported from Madagascar to SU.
- * STATUS: predict.c is ported. Needs apfilt.c to link
- *         (via the pwd.c dependency).
- *
  * predict_init / predict_close : call once
  * predict_step                 : the core call used by seislet.c
  */

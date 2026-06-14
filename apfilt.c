@@ -4,9 +4,6 @@
  * Ported from Madagascar (Copyright 2004 University of Texas at Austin)
  * to Seismic Unix.
  *
- * STATUS: COMPLETE. No remaining dependencies.
- *
- * CHANGES FROM ORIGINAL (algorithm is 100% identical):
  *   #include <rsf.h>                          → #include <stdlib.h>
  *   b = (double*) sf_alloc(n+1,sizeof(double)) → malloc + null check
  *

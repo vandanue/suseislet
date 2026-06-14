@@ -1,21 +1,5 @@
 /*
  * allp2.c  --  2D all-pass plane-wave destruction filter
- *
- * Ported from Madagascar (Copyright 2004 University of Texas at Austin)
- * to Seismic Unix.
- *
- * STATUS: Ported. CANNOT LINK yet — needs apfilt.c for
- *         apfilt_init, apfilt_close, passfilter, aderfilter.
- *
- * CHANGES FROM ORIGINAL:
- *   #include <rsf.h>               → SU headers + stdbool + stdlib
- *   #ifndef _allp2_h typedef...    → removed (now in allp2.h)
- *   sf_alloc(1, sizeof(*ap))       → malloc(sizeof(*ap)) + null check
- *   sf_floatalloc(2*nw+1)          → ealloc1float(2*nw+1)
- *   sf_adjnull(adj,add,n1,n2,x,y)  → adjnull(adj,add,n1,n2,x,y)
- *   SF_NINT(x)                     → SF_NINT(x) macro (from suutils.h)
- *
- * Algorithm (allpass21, allpass21_lop) is unchanged.
  */
 
 #include <stdlib.h>     /* malloc, free                               */

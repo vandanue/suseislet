@@ -1,24 +1,5 @@
 /*
  * predict.c  --  Trace prediction with plane-wave destruction
- *
- * Ported from Madagascar (Copyright 2004 University of Texas at Austin)
- * to Seismic Unix.
- *
- * STATUS: Ported. CANNOT LINK yet — needs apfilt.c (via pwd.c).
- *
- * CHANGES FROM ORIGINAL:
- *   #include <rsf.h>                → SU headers
- *   sf_bands slv                   → su_bands slv  (from suband.h)
- *   sf_banded_init(n1, nb)         → suband_init(n1, nb)
- *   sf_banded_define(slv,diag,off) → suband_define(slv, diag, offd)
- *   sf_banded_solve(slv, trace)    → suband_solve(slv, trace)
- *   sf_banded_close(slv)           → suband_close(slv)
- *   sf_floatalloc(n)               → ealloc1float(n)
- *   sf_floatalloc2(n1, nb)         → ealloc2float(n1, nb)
- *   sf_error("msg",...)            → err("msg",...)
- *   sf_adjnull(adj,add,nx,ny,x,y)  → adjnull(adj,add,nx,ny,x,y)
- *
- * All algorithm code (regularization, predict_step, etc.) is unchanged.
  */
 
 #include <stdbool.h>

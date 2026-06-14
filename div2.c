@@ -1,22 +1,5 @@
 /*
  * div2.c  --  2-D smooth division via conjugate gradient
- *
- * Ported from Madagascar (Copyright 2004 University of Texas at Austin)
- * to Seismic Unix.  STATUS: COMPLETE.
- *
- * CHANGES FROM ORIGINAL:
- *   #include <rsf.h>                     → SU headers + stdbool
- *   #include "gauss2.h"                  → removed (gauss path not ported)
- *   sf_triangle2_init(r1,r2,n1,n2,1)     → sutriangle_init(r1, r2, n1, n2)
- *   sf_triangle2_close()                 → sutriangle_close()
- *   sf_conjgrad_init(n,n,n,n,1.,1e-6,v,0)→ sucg_init(n)
- *   sf_conjgrad_close()                  → sucg_close()
- *   sf_conjgrad(NULL,W_lop,S_lop,p,r,d,n)→ sucg(p, rat, num, niter)
- *   sf_weight_init(den)                  → suweight_init(den)
- *   sf_floatalloc(n)                     → ealloc1float(n)
- *   gauss=true  path                     → removed (warns, falls through)
- *
- * All algorithm logic is identical to the Madagascar original.
  */
 
 #include <stdlib.h>    /* free      */

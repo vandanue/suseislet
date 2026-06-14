@@ -3,9 +3,6 @@
 /*
  * suutils.h  --  Replacements for RSF utility functions
  *
- * Every ported Madagascar file should #include this header.
- * It replaces three things from rsf.h that appear everywhere:
- *
  *   SF_NINT(x)      round float to nearest int  (was an RSF macro)
  *   adjnull(...)    zero output arrays           (was sf_adjnull)
  */
@@ -18,7 +15,7 @@
  * RSF original: #define SF_NINT(x) ((int)((x)>0?(x)+.5:(x)-.5))
  * Used in allp2.c for the drift correction index.
  * ------------------------------------------------------------------ */
-#define SF_NINT(x)  ((int)((x) < 0.0f ? (x) - 0.5f : (x) + 0.5f))
+#define SF_NINT(x) ((int)((x) < 0.0f ? (x) - 0.5f : (x) + 0.5f))
 
 /* ------------------------------------------------------------------
  * adjnull  --  zero output arrays before accumulation

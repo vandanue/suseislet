@@ -2,17 +2,6 @@
 #define DIV2_H
 /*
  * div2.h  --  2D smooth division (regularized least-squares)
- *
- * STATUS: PENDING — needs conjugate gradient + triangle smoother.
- *
- * div2.c replaces the following RSF infrastructure:
- *   sf_triangle2_init / sf_triangle2_lop / sf_triangle2_close
- *   sf_conjgrad_init  / sf_conjgrad       / sf_conjgrad_close
- *   sf_weight_init    / sf_weight_lop
- *
- * Plan: implement sutriangle.c (triangle smoother) and
- *       suconjgrad.c (conjugate gradient) to replace these.
- *       Both are ~40–60 lines of standard C each.
  */
 
 #include <stdbool.h>

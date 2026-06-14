@@ -3,15 +3,11 @@
 /*
  * apfilt.h  --  All-pass filter coefficients
  *
- * STATUS: STUB. You still need apfilt.c from Madagascar.
  *
  * apfilt.c computes Wilson all-pass filter coefficients for a
  * fractional sample shift. These are used in pwd.c and allp2.c
  * to implement the plane-wave prediction/destruction filter.
  *
- * TO FIND IT:
- *   find /path/to/madagascar -name "apfilt.c"
- *   (likely in user/fomel/ or system/seismic/)
  *
  * FUNCTIONS DECLARED HERE (implemented in apfilt.c):
  *   apfilt_init(nw)        - allocate filter of order nw

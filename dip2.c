@@ -4,18 +4,6 @@
  * Ported from Madagascar (Copyright 2004 University of Texas at Austin)
  * to Seismic Unix.  STATUS: COMPLETE.
  *
- * CHANGES FROM ORIGINAL:
- *   #include <rsf.h>                   → SU headers + stdbool + float.h
- *   #include "div2.h"                  → same (our ported div2.c)
- *   #include "allp2.h"                 → same (our ported allp2.c)
- *   sf_floatalloc2(n1, n2)             → ealloc2float(n1, n2)
- *   sf_warning("fmt", ...)             → warn("fmt", ...)
- *
- *   allpass2_init(nw,nj,n1,n2,p) [5-arg Madagascar version]
- *   → allpass2_init(nw,nj,n1,n2,false,p) [6-arg, our allp2.c]
- *      (drift=false is the standard non-drifting mode)
- *
- * All algorithm logic is identical to the Madagascar original.
  */
 
 #include <math.h>      /* sqrtf, fabsf, expf     */

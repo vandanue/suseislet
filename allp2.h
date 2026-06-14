@@ -2,15 +2,6 @@
 #define ALLP2_H
 /*
  * allp2.h  --  2D all-pass plane-wave destruction filter
- *
- * Ported from Madagascar to SU.
- * STATUS: allp2.c is ported. Needs apfilt.c to link.
- *
- * NOTE on version mismatch (dip2.c vs allp2.c):
- *   Original dip2.c calls: allpass2_init(nw, nj, n1, n2, p)      [5 args]
- *   But allp2.c defines:   allpass2_init(nw, nj, nx, ny, drift, pp) [6 args]
- *   When you port dip2.c, fix the call to:
- *     ap = allpass2_init(nw, nj, n1, n2, false, p);
  */
 
 #include <stdbool.h>
