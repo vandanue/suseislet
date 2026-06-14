@@ -7,10 +7,10 @@
 #include <stdbool.h>
 #include <stdlib.h> /* free                   */
 
+#include "su.h" /* ealloc2float, warn     */
 #include "allp2.h"
 #include "dip2.h"
 #include "div2.h"
-#include "su.h" /* ealloc2float, warn     */
 #include "suutils.h"
 
 /* ---- module-level state (private) ---- */

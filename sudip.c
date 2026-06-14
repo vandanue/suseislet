@@ -21,9 +21,9 @@
 #include <stdlib.h> /* free     */
 #include <string.h> /* memcpy   */
 
-#include "dip2.h"
-#include "segy.h" /* segy struct                                */
 #include "su.h"   /* gettr, puttr, getpar*, ealloc*, warn, err */
+#include "segy.h" /* segy struct                                */
+#include "dip2.h"
 #include "suutils.h"
 
 /* ------------------------------------------------------------------ */

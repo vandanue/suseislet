@@ -34,9 +34,9 @@
  *
  * DEPENDENCIES: threshold.c (for mode=2), suutils.c
  */
-
-#include "segy.h"
+ 
 #include "su.h"
+#include "segy.h"
 #include "threshold.h"
 #include <string.h> /* memset */
 

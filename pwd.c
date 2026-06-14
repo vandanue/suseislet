@@ -5,9 +5,10 @@
 #include <stdbool.h> /* bool, true, false                          */
 #include <stdlib.h>  /* malloc, free                               */
 
+#include "su.h" /* ealloc1float, ealloc2float, err            */
 #include "apfilt.h" /* apfilt_init, apfilt_close, passfilter      */
 #include "pwd.h"
-#include "su.h" /* ealloc1float, ealloc2float, err            */
+
 
 /* Full struct definition (private to this file) */
 struct Pwd {

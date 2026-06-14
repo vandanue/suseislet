@@ -10,9 +10,9 @@
 #include <stdlib.h>  /* free                                       */
 #include <string.h>  /* memcpy                                     */
 
+#include "su.h"      /* gettr, puttr, fgettr, getpar*, ealloc*, err */
 #include "segy.h" /* segy struct                                 */
 #include "seislet.h"
-#include "su.h"      /* gettr, puttr, fgettr, getpar*, ealloc*, err */
 #include "suutils.h" /* adjnull (used by seislet.c)                */
 
 /* ------------------------------------------------------------------ */

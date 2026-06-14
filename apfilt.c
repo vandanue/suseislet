@@ -7,8 +7,8 @@
  * expansion. These are called by pwd.c (passfilter, aderfilter).
  */
 
-#include "apfilt.h"
 #include "su.h"     /* err()        */
+#include "apfilt.h"
 #include <stdlib.h> /* malloc, free */
 
 static int n;     /* filter order = 2*nw */

@@ -17,8 +17,8 @@
  * The input diag[] and offd[] arrays are NOT modified.
  */
 
-#include "suband.h"
 #include "su.h"     /* ealloc1float, ealloc2float, err */
+#include "suband.h"
 #include <stdlib.h> /* malloc, free */
 
 struct SuBands {

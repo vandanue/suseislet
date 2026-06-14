@@ -5,9 +5,9 @@
 #include <math.h>    /* sqrtf                                     */
 #include <stdbool.h> /* bool, true, false                         */
 
+#include "su.h"      /* ealloc1float, ealloc2float, err           */
 #include "predict.h"
 #include "seislet.h"
-#include "su.h"      /* ealloc1float, ealloc2float, err           */
 #include "suutils.h" /* adjnull (replaces sf_adjnull)             */
 
 /* ---- module-level state (private) ---- */
